@@ -54,7 +54,7 @@ Appointment status, monthly trend, insurance provider split, patient gender and 
 ### 2. Doctors, Treatments & Billing
 Doctor workload, treatment volume vs. average bill, payment status and method, monthly billing, and branch-level workload. Slicers: **Month, Specialization, Status**.
 
-![Doctors, Treatments & Billing]()
+![Doctors, Treatments & Billing](https://github.com/Ranjan234/Power-BI-Projects/blob/main/Project_07/Files/Biliing.png)
 
 ### 3. Drill-down example: Dermatology
 Filtering by specialization updates every KPI and chart (Dermatology: Avg Bill 2.90K, Completion Rate 20%, Outstanding 137.38K).
