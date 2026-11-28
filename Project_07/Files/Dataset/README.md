@@ -2,7 +2,7 @@
 
 An interactive Power BI dashboard that analyses hospital appointments, patient demographics, doctor workload, treatment costs and billing performance, and shows where the hospital is losing appointment slots and revenue.
 
-![Overview & Appointments](images/01_overview_appointments.png)
+![Overview & Appointments](https://github.com/Ranjan234/Power-BI-Projects/blob/main/Project_07/Files/Overview.png)
 
 ---
 
@@ -49,17 +49,17 @@ Hospital management needs to know:
 ### 1. Overview & Appointments
 Appointment status, monthly trend, insurance provider split, patient gender and age distribution, and payment status by month. Slicers: **Month, Hospital Branch, Insurance**.
 
-![Overview](images/01_overview_appointments.png)
+![Overview](https://github.com/Ranjan234/Power-BI-Projects/blob/main/Project_07/Files/Biliing.png)
 
 ### 2. Doctors, Treatments & Billing
 Doctor workload, treatment volume vs. average bill, payment status and method, monthly billing, and branch-level workload. Slicers: **Month, Specialization, Status**.
 
-![Doctors, Treatments & Billing](images/02_doctors_treatments_billing.png)
+![Doctors, Treatments & Billing]()
 
 ### 3. Drill-down example: Dermatology
 Filtering by specialization updates every KPI and chart (Dermatology: Avg Bill 2.90K, Completion Rate 20%, Outstanding 137.38K).
 
-![Dermatology filter](images/03_dermatology_filter.png)
+![Dermatology filter](https://github.com/Ranjan234/Power-BI-Projects/blob/main/Project_07/Files/Page2.png)
 
 ## 🛠️ Tools & Skills Used
 
@@ -87,9 +87,10 @@ hospital-operations-dashboard/
 ## 🚀 How to Use
 
 1. Clone or download this repository.
-2. Open `hospital_operations_dashboard.pbix` in [Power BI Desktop](eyJrIjoiNmU5NjhiM2EtNWVlZC00NDQ2LWEyMDktYWQ5MTlmYWU1YTRlIiwidCI6Ijc1ODk4MjEwLWZiNTUtNDk2ZS1iMDEyLWUxYzAzZDEzYWI2MCJ9).
-3. If prompted, update the data source path to the files in the `data/` folder.
-4. Use the slicers and the navigation buttons to explore the three pages.
+2. Open `hospital_operations_dashboard.pbix` in
+   [Power BI Desktop](https://app.powerbi.com/view?r=eyJrIjoiNmU5NjhiM2EtNWVlZC00NDQ2LWEyMDktYWQ5MTlmYWU1YTRlIiwidCI6Ijc1ODk4MjEwLWZiNTUtNDk2ZS1iMDEyLWUxYzAzZDEzYWI2MCJ9).
+4. If prompted, update the data source path to the files in the `data/` folder.
+5. Use the slicers and the navigation buttons to explore the three pages.
 
 ## 📊 Dataset
 
@@ -106,7 +107,7 @@ The data covers **200 appointments across 50 patients in 2023**, with fields for
 
 ## 👤 Author
 
-**[Your Name]**
-[LinkedIn](https://linkedin.com/in/your-profile) | [GitHub](https://github.com/your-username) | [Email](mailto:soumyanalyst323@gmail.com)
+**[Soumya Ranjan Sahoo]**
+[LinkedIn](https://https://www.linkedin.com/in/soumyaranjansahoo0/) | [GitHub](https://github.com/Ranjan234) | [Email](mailto:soumyanalyst323@gmail.com)
 
 ⭐ If you found this project useful, consider giving it a 
