@@ -68,7 +68,6 @@ Filtering by specialization updates every KPI and chart (Dermatology: Avg Bill 2
 - **Power Query** for data cleaning and transformation
 - Data modelling, slicers and page navigation buttons, KPI cards, drill-down analysis
 
-> Edit this list to match exactly what you used (e.g. SQL, Excel, Python).
 
 ## 📂 Repository Structure
 
